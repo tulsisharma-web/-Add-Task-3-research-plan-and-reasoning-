@@ -1,0 +1,8 @@
+'''Task 3: Research Plan — Evaluating Open Source Models for Student Competence Analysis
+
+Research plan
+
+I will identify candidate open-source models focused on code understanding (e.g., CodeT5, CodeBERT and their variants) by surveying model repositories and recent comparative papers. For each candidate I will gather practical artifacts (pretrained checkpoints, model card on Hugging Face or GitHub, inference code examples), evaluate license/usage restrictions, and shortlist models that explicitly support Python and code-understanding tasks (code summarization, code2text, embeddings for semantic retrieval). My initial screening will prioritize models with demonstrated code-understanding performance and active maintenance (e.g., CodeT5 has official checkpoints and documentation for code tasks; CodeBERT is well-cited for code–NL tasks). :contentReference[oaicite:0]{index=0}
+
+To validate applicability for student competence analysis I will design a small evaluation pipeline: (1) collect a set of student Python snippets covering typical beginner-to-intermediate mistakes (logic errors, wrong types, off-by-one, missing edge cases); (2) run the shortlisted model(s) to generate question prompts, code explanations, or embeddings that can be used to produce targeted prompts; (3) measure qualitative metrics (are prompts concept-focused, non-revealing, and actionable?) and simple quantitative proxies (precision of identified issues on labeled examples, diversity of generated assessment prompts). I’ll iterate using human-in-the-loop feedback (teacher/student judges) and compare results across models to pick the most promising candidate for deeper integration. :contentReference[oaicite:1]{index=1}
+'''
